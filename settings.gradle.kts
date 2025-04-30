@@ -21,4 +21,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "CurvedBottomBar"
 include(":app")
+include(":components")
+
  
