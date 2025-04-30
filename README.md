@@ -19,7 +19,7 @@ Add the dependency to your app's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.github.Pathrinarayanan:CurvedBottomBar:main-SNAPSHOT")
+    implementation("com.github.Pathrinarayanan:CurvedBottomBar:main")
 }
 ```
 
