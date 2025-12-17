@@ -67,7 +67,7 @@ fun MusicProgressBar(modifier : Modifier,
     }
 }
 @Composable
-fun SmoothAudioWaveform(
+fun AudioWaveform(
     amplitudes: FloatArray,
     modifier: Modifier = Modifier,
     waveColor: Color = Color(0xff6DD5ED),
