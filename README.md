@@ -1,5 +1,6 @@
 # CurvedBottomBar
 
+[![Android CI](https://github.com/Pathrinarayanan/CurvedBottomBar/actions/workflows/android.yml/badge.svg)](https://github.com/Pathrinarayanan/CurvedBottomBar/actions/workflows/android.yml)
 [![JitPack](https://jitpack.io/v/Pathrinarayanan/CurvedBottomBar.svg)](https://jitpack.io/#Pathrinarayanan/CurvedBottomBar)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
 ![minSdk](https://img.shields.io/badge/minSdk-24-3DDC84?logo=android&logoColor=white)
