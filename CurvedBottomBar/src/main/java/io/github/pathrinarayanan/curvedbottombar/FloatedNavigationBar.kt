@@ -1,4 +1,4 @@
-package com.example.curvedbottombar
+package io.github.pathrinarayanan.curvedbottombar
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
@@ -40,7 +40,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.curvedbottombar.model.NavItem
+import io.github.pathrinarayanan.curvedbottombar.model.NavItem
 @Composable
 fun FloatedNavigationBar(
     modifier: Modifier = Modifier,
@@ -60,12 +60,11 @@ fun FloatedNavigationBar(
             .background(backgroundColor)
     ) {
         val maxWidth = constraints.maxWidth
-        val itemWidth = maxWidth / items.size.toFloat()
-        val ballPosition = remember { Animatable((itemWidth * selectedIndex) + (itemWidth / 2)) }
+        val ballPosition = remember { Animatable(ballCenterX(maxWidth.toFloat(), items.size, selectedIndex)) }
 
         LaunchedEffect(selectedIndex) {
             ballPosition.animateTo(
-                targetValue = (itemWidth * selectedIndex) + (itemWidth / 2),
+                targetValue = ballCenterX(maxWidth.toFloat(), items.size, selectedIndex),
                 animationSpec = spring(
                     dampingRatio = Spring.DampingRatioMediumBouncy,
                     stiffness = Spring.StiffnessLow
@@ -193,4 +192,11 @@ fun FloatedNavigationBar(
             }
         }
     }
+}
+
+/** X of the ball's centre: the middle of the selected slot when [itemCount] slots share [totalWidth]. */
+internal fun ballCenterX(totalWidth: Float, itemCount: Int, selectedIndex: Int): Float {
+    require(itemCount > 0) { "items must not be empty" }
+    val slot = totalWidth / itemCount
+    return slot * selectedIndex.coerceIn(0, itemCount - 1) + slot / 2
 }

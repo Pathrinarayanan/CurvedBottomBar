@@ -1,4 +1,4 @@
-package com.example.curvedbottombar.ui.theme
+package io.github.pathrinarayanan.curvedbottombar.sample.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

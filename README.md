@@ -31,7 +31,7 @@ dependencyResolutionManagement {
 
 ```kotlin
 dependencies {
-    implementation("com.github.Pathrinarayanan:CurvedBottomBar:2.2.0")
+    implementation("com.github.Pathrinarayanan:CurvedBottomBar:3.0.0")
 }
 ```
 
@@ -40,8 +40,8 @@ dependencies {
 ### FloatedNavigationBar
 
 ```kotlin
-import com.example.curvedbottombar.FloatedNavigationBar
-import com.example.curvedbottombar.model.NavItem
+import io.github.pathrinarayanan.curvedbottombar.FloatedNavigationBar
+import io.github.pathrinarayanan.curvedbottombar.model.NavItem
 
 val items = listOf(
     NavItem(Icons.Default.Home, "Home"),
@@ -75,7 +75,7 @@ Scaffold(
 ### CurvedBottomBar
 
 ```kotlin
-import com.example.curvedbottombar.CurvedBottomBar
+import io.github.pathrinarayanan.curvedbottombar.CurvedBottomBar
 
 Box(contentAlignment = Alignment.TopCenter) {
     CurvedBottomBar(
@@ -115,7 +115,11 @@ Box(contentAlignment = Alignment.TopCenter) {
 
 ## Releases
 
-See [Tags](https://github.com/Pathrinarayanan/CurvedBottomBar/tags). The latest is **2.2.0**, which added `FloatedNavigationBar`.
+The latest is **3.0.0**, which moves the package to `io.github.pathrinarayanan.curvedbottombar`. See [CHANGELOG.md](CHANGELOG.md) for the one-line import change when upgrading from 2.x.
+
+## Sample app
+
+The `app` module demos both bars. Run it with `./gradlew :app:installDebug`.
 
 ## License
 

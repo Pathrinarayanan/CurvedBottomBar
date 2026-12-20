@@ -1,5 +1,3 @@
-import org.apache.commons.logging.LogFactory.release
-
 plugins {
     alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.android)
@@ -8,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.curvedbottombarr"
+    namespace = "io.github.pathrinarayanan.curvedbottombar"
     compileSdk = 35
 
     defaultConfig {
@@ -71,7 +69,7 @@ afterEvaluate {
             create<MavenPublication>("release") {
                 groupId = "com.github.Pathrinarayanan"
                 artifactId = "CurvedBottomBar"
-                version = "1.2.1"
+                version = "3.0.0" // JitPack overrides this with the git tag
 
                 from(components["release"])
             }

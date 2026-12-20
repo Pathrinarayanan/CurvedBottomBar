@@ -1,4 +1,4 @@
-package com.example.curvedbottombar.ui.theme
+package io.github.pathrinarayanan.curvedbottombar.sample.ui.theme
 
 import android.app.Activity
 import android.os.Build
